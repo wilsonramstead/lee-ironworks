@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<!--
+  DEMO SITE — Lee Ironworks, Port Charlotte FL.
+  Built by Wilson Innovations as an unsolicited demo. Not the business's official site.
+  The <meta name="robots" content="noindex, nofollow"> tag below keeps this out of search
+  results while it is a demo. REMOVE THAT TAG when the site goes live.
+  Photography is licensed stock standing in for the shop's own work — swap for Jeff's
+  photos of the shop and finished pieces once the site is live.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lee Ironworks — Welding &amp; Fabrication in Port Charlotte, FL</title>
+<meta name="description" content="Welding and metal fabrication in Port Charlotte, Florida — repairs other shops turned down, support brackets, antique metal work and one-off pieces. Rated 5.0 across 15 Google reviews. Call (941) 625-9555.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lee Ironworks — Welding &amp; Fabrication in Port Charlotte, FL">
+<meta property="og:description" content="A retired weld-inspection manager of 30 years reviewed this shop. Repairs, support brackets and one-off pieces on Electric Way in Port Charlotte. Rated 5.0 across 15 Google reviews.">
+<meta property="og:url" content="https://wilsoninnovations.net/lee-ironworks/">
+<meta property="og:image" content="https://wilsoninnovations.net/lee-ironworks/img/og-lee-ironworks.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="629">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wilsoninnovations.net/lee-ironworks/img/og-lee-ironworks.jpg">
+<meta name="theme-color" content="#1a1e23">
+<link rel="canonical" href="https://wilsoninnovations.net/lee-ironworks/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Asset&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a1e23'/%3E%3Crect x='6.5' y='6.5' width='19' height='19' rx='3' fill='none' stroke='%23aab5c1' stroke-width='2'/%3E%3Cpath d='M10 22 L22 10' stroke='%23d1552a' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<style>
+:root{
+  --iron:#1a1e23;
+  --iron-2:#22262d;
+  --iron-3:#2a2f37;
+  --anvil:#aab5c1;
+  --anvil-2:#7f8996;
+  --arc:#4f6a86;
+  --ember:#d1552a;
+  --ember-hi:#f4a768;
+  --ember-dp:#8c2f10;
+  --paper:#eaeef2;
+  --dim:#9aa4b0;
+  --dimmer:#79838f;
+  --line:rgba(170,181,193,.14);
+  --line-2:rgba(170,181,193,.27);
+  --glass:rgba(30,35,42,.62);
+  --wrap:1160px;
+  --r:14px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --disp:"Asset","Inter",Georgia,serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--iron);
+  color:var(--paper);
+  font-family:var(--body);
+  font-size:17px;
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+
+/* ---------- aurora + grain + plate-hatch atmosphere ---------- */
+.atmos{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(96px);opacity:.42}
+.blob.b1{width:74vw;height:74vw;max-width:860px;max-height:860px;top:-28vw;left:-20vw;
+  background:radial-gradient(circle at 50% 50%, rgba(209,85,42,.72) 0%, rgba(140,47,16,.32) 46%, transparent 72%);
+  animation:drift1 40s ease-in-out infinite alternate}
+.blob.b2{width:64vw;height:64vw;max-width:740px;max-height:740px;top:44vh;right:-26vw;
+  background:radial-gradient(circle at 50% 50%, rgba(79,106,134,.72) 0%, rgba(79,106,134,.26) 48%, transparent 73%);
+  animation:drift2 50s ease-in-out infinite alternate}
+.blob.b3{width:60vw;height:60vw;max-width:690px;max-height:690px;bottom:-22vw;left:10vw;
+  background:radial-gradient(circle at 50% 50%, rgba(244,167,104,.34) 0%, rgba(90,99,112,.3) 50%, transparent 74%);
+  animation:drift3 58s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate3d(7vw,6vh,0) scale(1.14)}}
+@keyframes drift2{to{transform:translate3d(-8vw,-7vh,0) scale(1.1)}}
+@keyframes drift3{to{transform:translate3d(6vw,-5vh,0) scale(1.17)}}
+
+.grain{position:fixed;inset:-120px;z-index:1;pointer-events:none;opacity:.055;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='210' height='210'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='210' height='210' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* plate hatch: the grind-mark motif running under the whole page */
+.hatch{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.55;
+  background-image:repeating-linear-gradient(118deg, rgba(170,181,193,.05) 0 1px, transparent 1px 26px);
+  -webkit-mask-image:radial-gradient(140% 105% at 50% 0%, #000 0%, rgba(0,0,0,.28) 60%, transparent 100%);
+  mask-image:radial-gradient(140% 105% at 50% 0%, #000 0%, rgba(0,0,0,.28) 60%, transparent 100%)}
+
+/* ---------- layout ---------- */
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding-top:0;padding-right:22px;padding-bottom:0;padding-left:22px;position:relative;z-index:2}
+section{position:relative;z-index:2}
+.sec{padding-top:74px;padding-right:0;padding-bottom:74px;padding-left:0}
+.sec-tight{padding-top:52px;padding-right:0;padding-bottom:52px;padding-left:0}
+
+/* ---------- typography ---------- */
+h1{font-family:var(--disp);font-weight:400;margin:0;line-height:.96;
+  letter-spacing:-.035em;font-size:clamp(2.45rem,11.1vw,6.1rem)}
+h2{font-family:var(--body);font-weight:800;margin:0;line-height:1.07;
+  letter-spacing:-.028em;font-size:clamp(1.55rem,4.7vw,2.7rem)}
+h3{font-family:var(--body);font-weight:700;font-size:clamp(1.12rem,2.6vw,1.36rem);
+  line-height:1.28;letter-spacing:-.014em;margin:0}
+p{margin-top:0;margin-right:0;margin-bottom:1.05em;margin-left:0}
+.grad{
+  background:linear-gradient(102deg,#ffffff 0%,#e4e9ee 26%,var(--anvil) 58%,#6f7b88 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.grad-e{
+  background:linear-gradient(102deg,#ffdcbe 0%,var(--ember-hi) 32%,var(--ember) 66%,var(--ember-dp) 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.lead{font-size:clamp(1.02rem,2.1vw,1.16rem);color:var(--dim);max-width:60ch}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:.71rem;
+  font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--anvil);
+  margin-top:0;margin-right:0;margin-bottom:16px;margin-left:0}
+/* stitch-weld rule: three short bead dashes */
+.eyebrow .rule{display:inline-flex;gap:4px;flex:none;transform:skewX(-24deg)}
+.eyebrow .rule i{display:block;width:5px;height:12px;border-radius:1px}
+.eyebrow .rule i:nth-child(1){background:var(--ember)}
+.eyebrow .rule i:nth-child(2){background:var(--ember);opacity:.55}
+.eyebrow .rule i:nth-child(3){background:var(--anvil);opacity:.45}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:40;
+  background:rgba(26,30,35,.85);
+  -webkit-backdrop-filter:saturate(150%) blur(16px);backdrop-filter:saturate(150%) blur(16px);
+  border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;gap:12px;min-height:68px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-width:0;min-height:44px;margin-right:auto}
+.brand .mk{width:26px;height:26px;flex:none}
+.brand b{display:block;font-weight:700;font-size:clamp(.97rem,3.8vw,1.16rem);
+  letter-spacing:-.022em;line-height:1.12}
+.brand small{display:block;font-size:.6rem;letter-spacing:.19em;text-transform:uppercase;
+  color:var(--dimmer);font-weight:700;margin-top:3px}
+.hdr-call{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;min-width:44px;
+  padding-top:0;padding-right:17px;padding-bottom:0;padding-left:17px;border-radius:999px;
+  text-decoration:none;font-weight:700;font-size:.94rem;white-space:nowrap;flex:none;
+  color:#fff;background:linear-gradient(135deg,var(--ember) 0%,var(--ember-dp) 100%);
+  border:1px solid rgba(255,255,255,.2);
+  box-shadow:0 6px 22px rgba(140,47,16,.5)}
+.hdr-call:hover{filter:brightness(1.13)}
+
+/* ---------- buttons ---------- */
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;
+  padding-top:0;padding-right:24px;padding-bottom:0;padding-left:24px;
+  border-radius:999px;text-decoration:none;font-weight:700;font-size:1rem;position:relative;overflow:hidden}
+.btn-a{color:#fff;background:linear-gradient(135deg,var(--ember) 0%,var(--ember-dp) 100%);
+  border:1px solid rgba(255,255,255,.22);box-shadow:0 10px 32px rgba(140,47,16,.48)}
+.btn-a::after{content:"";position:absolute;top:0;left:-140%;width:60%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-18deg)}
+.btn-a:hover::after{animation:sheen .85s ease}
+@keyframes sheen{to{left:150%}}
+.btn-b{color:var(--paper);background:rgba(255,255,255,.05);border:1px solid var(--line-2);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.btn-b:hover{background:rgba(255,255,255,.1)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding-top:56px;padding-right:0;padding-bottom:66px;padding-left:0;overflow:hidden}
+.hero-media{position:absolute;inset:0;z-index:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:56% 52%;
+  filter:brightness(.95) contrast(1.05) saturate(1.03)}
+.hero-media::after{content:"";position:absolute;inset:0;z-index:3;
+  background:linear-gradient(180deg,rgba(26,30,35,.6) 0%,rgba(26,30,35,.38) 28%,rgba(26,30,35,.84) 78%,var(--iron) 100%),
+             linear-gradient(96deg,rgba(26,30,35,.95) 0%,rgba(26,30,35,.68) 46%,rgba(26,30,35,.16) 78%,rgba(209,85,42,.2) 100%)}
+/* giant outlined ghost wordmark behind the hero copy */
+.ghost{position:absolute;z-index:2;right:-.05em;bottom:-.1em;margin:0;pointer-events:none;
+  font-family:var(--disp);font-weight:400;font-size:clamp(6rem,23vw,17rem);
+  line-height:.78;letter-spacing:-.05em;color:transparent;
+  -webkit-text-stroke:1.5px rgba(170,181,193,.1);opacity:.9}
+.hero .wrap{position:relative;z-index:4}
+.hero h1{margin-top:0;margin-right:0;margin-bottom:20px;margin-left:0}
+.hero .lead{margin-bottom:26px;color:#c7cfd8;max-width:52ch}
+.hero .btns{margin-bottom:24px}
+
+.stars-row{display:flex;align-items:center;gap:11px;flex-wrap:wrap;margin-top:0;margin-right:0;margin-bottom:18px;margin-left:0}
+.stars{display:inline-flex;gap:3px}
+.stars svg{width:16px;height:16px;filter:drop-shadow(0 0 6px rgba(209,85,42,.55))}
+.rate-txt{font-size:.92rem;color:var(--dim)}
+.rate-txt b{color:var(--paper);font-weight:700}
+
+.hero-meta{display:flex;flex-wrap:wrap;gap:9px}
+.chip-pill{display:inline-flex;align-items:center;gap:9px;padding-top:8px;padding-right:14px;padding-bottom:8px;padding-left:14px;
+  border-radius:999px;font-size:.82rem;font-weight:500;color:var(--anvil);
+  background:rgba(255,255,255,.05);border:1px solid var(--line-2);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.chip-pill i{display:block;width:4px;height:11px;border-radius:1px;flex:none;background:var(--ember);transform:skewX(-24deg)}
+
+/* ---------- glass ---------- */
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);
+  -webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);
+  box-shadow:0 20px 56px rgba(0,0,0,.46)}
+
+/* ---------- ticker ---------- */
+.ticker{position:relative;z-index:2;overflow:hidden;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  background:linear-gradient(90deg,rgba(42,47,55,.9),rgba(34,38,45,.6))}
+.ticker-track{display:flex;width:max-content;animation:roll 46s linear infinite}
+.ticker-track span{display:inline-flex;align-items:center;
+  padding-top:13px;padding-right:0;padding-bottom:13px;padding-left:0;
+  font-size:.8rem;font-weight:600;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--anvil-2);white-space:nowrap}
+.ticker-track i{display:inline-block;width:4px;height:11px;flex:none;border-radius:1px;transform:skewX(-24deg);
+  background:var(--ember);margin-top:0;margin-right:17px;margin-bottom:0;margin-left:17px}
+@keyframes roll{to{transform:translate3d(-50%,0,0)}}
+
+/* ---------- work cards ---------- */
+.work{display:grid;grid-template-columns:1fr;gap:20px}
+.wcard{padding-top:28px;padding-right:26px;padding-bottom:30px;padding-left:26px;
+  display:flex;flex-direction:column;position:relative;overflow:hidden;
+  transition:transform .5s var(--ease),border-color .5s var(--ease)}
+.wcard::before{content:"";position:absolute;left:0;top:0;width:100%;height:2px;
+  background:linear-gradient(90deg,var(--ember) 0%,rgba(209,85,42,0) 62%)}
+.wcard:hover{transform:translateY(-4px);border-color:var(--line-2)}
+.wcard .mk{width:24px;height:24px;flex:none;margin-bottom:16px}
+.wcard-num{font-size:.72rem;font-weight:700;letter-spacing:.2em;color:var(--dimmer);
+  margin-top:0;margin-right:0;margin-bottom:9px;margin-left:0}
+.wcard h3{margin-top:0;margin-right:0;margin-bottom:11px;margin-left:0}
+.wcard p{color:var(--dim);font-size:.96rem;margin-bottom:0}
+
+/* ---------- story band ---------- */
+.band{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr;min-height:330px}
+.band-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(26,30,35,.32) 0%,rgba(26,30,35,.88) 44%,rgba(26,30,35,.97) 100%)}
+.band-body{position:relative;z-index:2;align-self:end;
+  padding-top:170px;padding-right:26px;padding-bottom:32px;padding-left:26px;max-width:60ch}
+.band-body h2{margin-top:0;margin-right:0;margin-bottom:16px;margin-left:0}
+.band-body p{color:#c7cfd8;font-size:.99rem;margin-bottom:1em}
+.pull{margin-top:0;margin-right:0;margin-bottom:20px;margin-left:0;
+  border-left:2px solid var(--ember);padding-top:2px;padding-right:0;padding-bottom:2px;padding-left:16px}
+.pull blockquote{margin:0;font-size:1.03rem;line-height:1.6;color:#e0e5eb}
+.pull cite{display:block;margin-top:10px;font-style:normal;font-size:.77rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--anvil-2);font-weight:700}
+
+/* ---------- split feature ---------- */
+.split{display:grid;grid-template-columns:1fr;gap:0;overflow:hidden}
+.split-img{position:relative;background:var(--iron-3);aspect-ratio:4/3;overflow:hidden}
+.split-img img{width:100%;height:100%;object-fit:cover;object-position:50% 46%;
+  filter:brightness(.93) contrast(1.03)}
+.split-img::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(26,30,35,.14) 0%,rgba(26,30,35,.5) 100%)}
+.split-body{padding-top:30px;padding-right:26px;padding-bottom:32px;padding-left:26px}
+.split-body h2{margin-top:0;margin-right:0;margin-bottom:16px;margin-left:0}
+.split-body p{color:var(--dim);font-size:.99rem}
+
+/* ---------- proof ---------- */
+.proof{display:grid;grid-template-columns:1fr;gap:16px}
+.proof-item{padding-top:23px;padding-right:22px;padding-bottom:24px;padding-left:22px;display:flex;gap:14px;align-items:flex-start}
+.proof-item .mk{width:20px;height:20px;flex:none;margin-top:4px}
+.proof-item h3{font-size:1.04rem;margin-top:0;margin-right:0;margin-bottom:7px;margin-left:0}
+.proof-item p{margin:0;color:var(--dim);font-size:.94rem;line-height:1.6}
+
+/* ---------- reviews ---------- */
+.rev-featured{padding-top:2px;margin-bottom:22px;position:relative;overflow:hidden;
+  border-radius:var(--r);background:linear-gradient(135deg,rgba(209,85,42,.55) 0%,rgba(170,181,193,.16) 34%,rgba(170,181,193,.07) 100%)}
+.rev-featured-in{background:rgba(28,32,39,.93);border-radius:calc(var(--r) - 1px);
+  padding-top:32px;padding-right:28px;padding-bottom:32px;padding-left:28px;position:relative;overflow:hidden}
+.rev-featured-in::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 130% at 100% 0%, rgba(209,85,42,.24) 0%, transparent 60%)}
+.rev-featured-in > *{position:relative}
+.rev-tag{display:inline-flex;align-items:center;gap:9px;margin-top:0;margin-right:0;margin-bottom:15px;margin-left:0;
+  padding-top:6px;padding-right:13px;padding-bottom:6px;padding-left:13px;border-radius:999px;
+  font-size:.68rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--ember-hi);
+  background:rgba(209,85,42,.14);border:1px solid rgba(209,85,42,.34)}
+.rev-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  margin-top:0;margin-right:0;margin-bottom:17px;margin-left:0}
+.rev-head .rev-tag{margin-bottom:0}
+.rev-featured .stars{margin-bottom:0}
+.rev-featured blockquote{margin:0;font-size:1.05rem;line-height:1.68;color:#dee4ea}
+.rev-featured cite{display:block;margin-top:17px;font-style:normal;font-weight:700;font-size:.85rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--anvil)}
+.rev-grid{display:grid;grid-template-columns:1fr;gap:22px}
+.rev-card{padding-top:26px;padding-right:24px;padding-bottom:26px;padding-left:24px;display:flex;flex-direction:column}
+.rev-card .stars{margin-bottom:13px}
+.rev-card blockquote{margin:0;font-size:.98rem;line-height:1.66;color:#dee4ea;flex:1}
+.rev-card cite{display:block;margin-top:15px;font-style:normal;font-weight:700;font-size:.83rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--anvil)}
+.agg{margin-top:24px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;
+  text-align:center;font-size:.94rem;color:var(--dim)}
+.agg b{color:var(--paper);font-weight:700}
+
+/* ---------- reach ---------- */
+.reach{display:grid;grid-template-columns:1fr;gap:22px}
+.reach-card{padding-top:28px;padding-right:26px;padding-bottom:30px;padding-left:26px}
+.reach-card h3{margin-top:0;margin-right:0;margin-bottom:16px;margin-left:0;
+  font-size:.95rem;letter-spacing:.15em;text-transform:uppercase;color:var(--anvil)}
+.tel-big{display:inline-flex;align-items:center;gap:11px;min-height:48px;
+  margin-top:4px;margin-right:0;margin-bottom:4px;margin-left:0;text-decoration:none;
+  font-weight:800;font-size:clamp(1.35rem,5.4vw,2rem);letter-spacing:-.035em}
+.addr{margin-top:2px;margin-right:0;margin-bottom:14px;margin-left:0;font-size:1.02rem;
+  line-height:1.55;color:var(--paper);font-style:normal}
+.note{font-size:.9rem;color:var(--dim);margin-top:14px;margin-right:0;margin-bottom:0;margin-left:0}
+.reach-card .note:first-of-type{margin-top:12px}
+
+/* ---------- closer ---------- */
+.closer{text-align:center;padding-top:48px;padding-right:26px;padding-bottom:50px;padding-left:26px;position:relative;overflow:hidden}
+.closer::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(110% 130% at 50% 100%, rgba(209,85,42,.36) 0%, transparent 62%)}
+.closer > *{position:relative}
+.closer h2{margin-top:0;margin-right:0;margin-bottom:15px;margin-left:0}
+.closer .lead{margin-top:0;margin-right:auto;margin-bottom:26px;margin-left:auto}
+.closer .btns{justify-content:center}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding-top:34px;padding-right:0;padding-bottom:40px;padding-left:0;
+  position:relative;z-index:2;background:rgba(26,30,35,.68)}
+.foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+.foot-b{display:flex;align-items:center;gap:11px}
+.foot-b .mk{width:20px;height:20px;flex:none;opacity:.9}
+.foot-b b{font-weight:700;font-size:1rem;letter-spacing:-.022em}
+.foot p{margin:0;font-size:.85rem;color:var(--dimmer)}
+.foot a[href^="tel:"]{display:inline-block;min-height:44px;line-height:44px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0;color:var(--dim)}
+.credit{font-size:.85rem;color:var(--dimmer)}
+.credit a{color:var(--dim);text-decoration-color:rgba(154,164,176,.4);text-underline-offset:3px}
+.credit a:hover{color:var(--anvil)}
+
+/* ---------- reveals (JS-gated) ---------- */
+.js .rv{opacity:0;transform:translateY(24px) scale(.978);filter:blur(6px);
+  transition:opacity .82s var(--ease),transform .82s var(--ease),filter .82s ease}
+.js .rv.in{opacity:1;transform:none;filter:none}
+
+/* ---------- responsive ---------- */
+@media (min-width:640px){
+  .proof{grid-template-columns:1fr 1fr}
+  .work{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  .sec{padding-top:98px;padding-bottom:98px}
+  .sec-tight{padding-top:68px;padding-bottom:68px}
+  .hero{padding-top:92px;padding-bottom:104px}
+  .work{grid-template-columns:repeat(3,1fr);gap:24px}
+  .rev-grid{grid-template-columns:1fr 1fr;gap:26px}   /* 2-COLUMN desktop reviews — never 3 */
+  .reach{grid-template-columns:1.05fr .95fr;gap:26px}
+  .band{min-height:430px}
+  .band-body{padding-top:64px;padding-right:56px;padding-bottom:58px;padding-left:56px;max-width:58ch}
+  .band::after{background:linear-gradient(96deg,rgba(26,30,35,.96) 0%,rgba(26,30,35,.87) 50%,rgba(26,30,35,.38) 100%)}
+  .split{grid-template-columns:.92fr 1.08fr;align-items:stretch}
+  .split-img{aspect-ratio:auto;height:100%;min-height:430px}
+  .split-body{padding-top:54px;padding-right:52px;padding-bottom:54px;padding-left:48px;align-self:center}
+  .split-img::after{background:linear-gradient(90deg,rgba(26,30,35,0) 52%,rgba(26,30,35,.5) 100%)}
+  .split.flip .split-img{order:2}
+  .split.flip .split-img::after{background:linear-gradient(270deg,rgba(26,30,35,0) 52%,rgba(26,30,35,.5) 100%)}
+  .split.flip .split-body{padding-right:48px;padding-left:52px}
+  .closer{padding-top:64px;padding-right:56px;padding-bottom:66px;padding-left:56px}
+  .rev-featured-in{padding-top:40px;padding-right:40px;padding-bottom:40px;padding-left:40px}
+}
+@media (max-width:700px){
+  .ghost{opacity:.5}
+  .blob.b3{display:none}
+}
+@media (max-width:600px){
+  .hdr-call span.lbl{display:none}
+  .hdr-call{padding-top:0;padding-right:13px;padding-bottom:0;padding-left:13px}
+  .brand small{display:none}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .blob{animation:none!important}
+  .ticker-track{animation:none!important}
+  .wcard,.split-img img{transition:none}
+  .btn-a:hover::after{animation:none}
+  .js .rv{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="atmos" aria-hidden="true">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+</div>
+<div class="grain" aria-hidden="true"></div>
+<div class="hatch" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <!-- mark: a steel plate with a glowing weld seam laid across it -->
+  <symbol id="seam" viewBox="0 0 24 24">
+    <rect x="2.6" y="2.6" width="18.8" height="18.8" rx="3" fill="none" stroke="#aab5c1" stroke-width="1.7"/>
+    <path d="M6.2 17.8 L17.8 6.2" stroke="#d1552a" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M6.2 17.8 L17.8 6.2" stroke="#f4a768" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="1.5 2.5"/>
+  </symbol>
+  <symbol id="star" viewBox="0 0 24 24">
+    <path fill="#d1552a" d="M12 1.6l3.1 6.7 7.3 1-5.3 5.2 1.3 7.4L12 18.4 5.6 21.9l1.3-7.4L1.6 9.3l7.3-1z"/>
+  </symbol>
+</svg>
+
+<header>
+  <div class="wrap hdr">
+    <a class="brand" href="#top">
+      <svg class="mk" aria-hidden="true"><use href="#seam"></use></svg>
+      <span>
+        <b>Lee Ironworks</b>
+        <small>Port Charlotte, Florida</small>
+      </span>
+    </a>
+    <a class="hdr-call" href="tel:+19416259555" aria-label="Call Lee Ironworks at (941) 625-9555">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span class="lbl">(941) 625-9555</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-media" aria-hidden="true">
+      <img src="img/hero-arc.jpg" alt="" width="1800" height="1200" fetchpriority="high">
+    </div>
+    <p class="ghost" aria-hidden="true">LEE</p>
+    <div class="wrap">
+      <div class="stars-row">
+        <span class="stars" aria-hidden="true">
+          <svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg>
+        </span>
+        <span class="rate-txt"><b>5.0</b> from <b>15</b> Google reviews</span>
+      </div>
+
+      <h1>Welded<br><span class="grad-e">right.</span></h1>
+
+      <p class="lead">Jeff Lee&rsquo;s welding and fabrication shop on Electric Way in Port Charlotte
+        &mdash; repairs other welders turned down, brackets that have to hold, and a steel turtle on
+        the bench beside them.</p>
+
+      <div class="btns">
+        <a class="btn btn-a" href="tel:+19416259555">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (941) 625-9555
+        </a>
+        <a class="btn btn-b" href="#inspector">Read the inspector&rsquo;s review</a>
+      </div>
+
+      <div class="hero-meta">
+        <span class="chip-pill"><i></i> Welding repair</span>
+        <span class="chip-pill"><i></i> Brackets &amp; supports</span>
+        <span class="chip-pill"><i></i> Antique &amp; one-off metal</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TICKER ================= -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Welding repair<i></i>Support brackets<i></i>Steel on hand<i></i>Antique metal repair<i></i>One-off pieces<i></i>Parts other shops refused<i></i>Port Charlotte<i></i></span>
+      <span>Welding repair<i></i>Support brackets<i></i>Steel on hand<i></i>Antique metal repair<i></i>One-off pieces<i></i>Parts other shops refused<i></i>Port Charlotte<i></i></span>
+    </div>
+  </div>
+
+  <!-- ================= THE INSPECTOR ================= -->
+  <section class="sec-tight" id="inspector">
+    <div class="wrap">
+      <div class="glass band rv">
+        <img class="band-img" src="img/grinder-sparks.jpg" alt="An angle grinder throwing a wide fan of orange sparks across a steel work table" width="1400" height="934">
+        <div class="band-body">
+          <p class="eyebrow"><span class="rule"><i></i><i></i><i></i></span> The review that counts</p>
+          <h2><span class="grad-e">Thirty years of<br>judging welds.</span></h2>
+          <div class="pull">
+            <blockquote>&ldquo;As a retired quality manager in charge of a weld inspection dept for 30 years,
+              I can tell a good weld when I see one.&rdquo;</blockquote>
+            <cite>Ben F. &middot; Google review</cite>
+          </div>
+          <p>Most welding reviews are written by people who are simply glad the thing works again. This one
+            was written by someone who spent three decades running the department that decided whether a
+            weld was good enough to pass.</p>
+          <p>He brought in a Victorian-era kerosene lamp holder, got it back repaired, and then left the
+            sentence above on Jeff&rsquo;s Google listing.</p>
+          <a class="btn btn-b" href="tel:+19416259555" style="min-height:48px;font-size:.96rem">Call the shop</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHAT COMES IN ================= -->
+  <section class="sec" id="work">
+    <div class="wrap">
+      <p class="eyebrow rv"><span class="rule"><i></i><i></i><i></i></span> What comes through the shop</p>
+      <h2 class="rv" style="margin-bottom:16px"><span class="grad">Three kinds of job.</span></h2>
+      <p class="lead rv" style="margin-bottom:34px">The reviews on this shop describe work at both ends of
+        the trade &mdash; brackets holding a load, and an antique lamp fitting nobody else wanted to touch.
+        Same welder, same bench.</p>
+
+      <div class="work">
+        <article class="glass wcard rv">
+          <svg class="mk" aria-hidden="true"><use href="#seam"></use></svg>
+          <p class="wcard-num">01</p>
+          <h3>Repairs other shops turned down</h3>
+          <p>One customer came in after being told by other welders that his part could not be fixed.
+            It was fixed. In his words it is &ldquo;still working fantastic today.&rdquo;</p>
+        </article>
+
+        <article class="glass wcard rv">
+          <svg class="mk" aria-hidden="true"><use href="#seam"></use></svg>
+          <p class="wcard-num">02</p>
+          <h3>Brackets, supports and structural welds</h3>
+          <p>Support brackets welded and modified to what the job actually needed &mdash; the work where
+            the weld is the only thing standing between a load and the floor.</p>
+        </article>
+
+        <article class="glass wcard rv">
+          <svg class="mk" aria-hidden="true"><use href="#seam"></use></svg>
+          <p class="wcard-num">03</p>
+          <h3>Antique pieces and one-offs</h3>
+          <p>A Victorian-era kerosene lamp holder came in and went back out repaired. A steel turtle was
+            on the bench the same visit. Heritage metal and one-off pieces get the same hand as the
+            structural work.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TOLD NO SPLIT ================= -->
+  <section class="sec-tight" id="repairs">
+    <div class="wrap">
+      <div class="glass split rv">
+        <div class="split-img">
+          <img src="img/bench-weld.jpg" alt="A welder in a hood leaning over a small piece clamped in a bench vise inside a workshop" width="1200" height="800" loading="lazy">
+        </div>
+        <div class="split-body">
+          <p class="eyebrow"><span class="rule"><i></i><i></i><i></i></span> Already been told no</p>
+          <h2 style="margin-bottom:16px"><span class="grad">Bring the part<br>anyway.</span></h2>
+          <div class="pull">
+            <blockquote>&ldquo;Very nice and fantastic at what he does ..other welders told me they could
+              not fix my part he did and still working fantastic today ...&rdquo;</blockquote>
+            <cite>Ray H. &middot; Google review</cite>
+          </div>
+          <p>A part another shop has already refused is rarely a normal job. It usually means awkward
+            access, a metal somebody guessed wrong about, or a repair that has to survive being loaded
+            again the day it goes back on.</p>
+          <p>That is exactly the category of work that keeps showing up in these reviews &mdash; and it
+            is worth one phone call before you write the part off and buy a new one.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STEEL SPLIT ================= -->
+  <section class="sec-tight" id="steel">
+    <div class="wrap">
+      <div class="glass split flip rv">
+        <div class="split-img">
+          <img src="img/steel-stock.jpg" alt="Cut ends of stacked steel rod stock, rusted orange at the tips, in a dark rack" width="1400" height="934" loading="lazy">
+        </div>
+        <div class="split-body">
+          <p class="eyebrow"><span class="rule"><i></i><i></i><i></i></span> Steel on the shelf</p>
+          <h2 style="margin-bottom:16px"><span class="grad">You don&rsquo;t have to<br>bring the metal.</span></h2>
+          <div class="pull">
+            <blockquote>&ldquo;Jeff also has a good inventory of steel four you needs.&rdquo;</blockquote>
+            <cite>Eric S. &middot; Google review</cite>
+          </div>
+          <p>A reviewer makes the point in passing, and it matters more than it sounds. For a small repair
+            or a bracket that needs a length of flat bar, having stock on the shelf is the difference
+            between the job happening this week and the job waiting on a supplier.</p>
+          <p>Call and describe what you have. If the steel is already there, the answer is usually short.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROOF ================= -->
+  <section class="sec-tight">
+    <div class="wrap">
+      <p class="eyebrow rv"><span class="rule"><i></i><i></i><i></i></span> What reviewers keep repeating</p>
+      <h2 class="rv" style="margin-bottom:30px"><span class="grad">The same four notes.</span></h2>
+      <div class="proof">
+        <div class="glass proof-item rv">
+          <svg class="mk" aria-hidden="true"><use href="#seam"></use></svg>
+          <div>
+            <h3>Priced like a small shop</h3>
+            <p>&ldquo;Reasonable prices,&rdquo; &ldquo;his prices are very reasonable,&rdquo; &ldquo;It&rsquo;s
+              affordable&rdquo; &mdash; three different reviewers, unprompted, saying the same thing.</p>
+          </div>
+        </div>
+        <div class="glass proof-item rv">
+          <svg class="mk" aria-hidden="true"><use href="#seam"></use></svg>
+          <div>
+            <h3>Right the first time</h3>
+            <p>Eliezer S. on getting his support brackets done: &ldquo;an awesome guy to talk with and get
+              your job done right the 1st time!&rdquo;</p>
+          </div>
+        </div>
+        <div class="glass proof-item rv">
+          <svg class="mk" aria-hidden="true"><use href="#seam"></use></svg>
+          <div>
+            <h3>Finished ahead of the promise</h3>
+            <p>&ldquo;He is a man of his word. Jeff finished my job earlier than he promised.&rdquo;
+              Early is rare enough in this trade that it made the review.</p>
+          </div>
+        </div>
+        <div class="glass proof-item rv">
+          <svg class="mk" aria-hidden="true"><use href="#seam"></use></svg>
+          <div>
+            <h3>People send their own family</h3>
+            <p>One reviewer&rsquo;s son had work done here too and &ldquo;also thought Jeff to be the best
+              ever.&rdquo; Another would &ldquo;recommend him to anyone.&rdquo;</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+  <section class="sec" id="reviews">
+    <div class="wrap">
+      <p class="eyebrow rv"><span class="rule"><i></i><i></i><i></i></span> Port Charlotte reviews</p>
+      <h2 class="rv" style="margin-bottom:32px"><span class="grad">Fifteen reviews.<br>Five stars, every one.</span></h2>
+
+      <div class="rev-featured rv">
+        <div class="rev-featured-in">
+          <div class="rev-head">
+            <p class="rev-tag">Retired weld-inspection manager, 30 years</p>
+            <span class="stars" aria-hidden="true">
+              <svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg>
+            </span>
+          </div>
+          <blockquote>&ldquo;Jeff did an excellent job repairing my Victorian era kerosene lamp holder. As a
+            retired quality manager in charge of a weld inspection dept for 30 years, I can tell a good weld
+            when I see one. The turtle was another project he was working on.&rdquo;</blockquote>
+          <cite>Ben F.</cite>
+        </div>
+      </div>
+
+      <div class="rev-grid">
+        <article class="glass rev-card rv">
+          <span class="stars" aria-hidden="true">
+            <svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg>
+          </span>
+          <blockquote>&ldquo;Jeff is an awesome guy to talk with and get your job done right the 1st time!
+            He welded support brackets that I decided have modified correctly. There&rsquo;s alot of people
+            out there today trying to rip you off with the excuse that covid made everything more expensive
+            but not with Jeff. It&rsquo;s affordable and you can trust his years of experience and expertise.
+            He is definitely the Welder to get the job done!&rdquo;</blockquote>
+          <cite>Eliezer S.</cite>
+        </article>
+
+        <article class="glass rev-card rv">
+          <span class="stars" aria-hidden="true">
+            <svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg>
+          </span>
+          <blockquote>&ldquo;Jeff Lee is the best. He knows what he is doing and his prices are very
+            reasonable. He is a man of his word. Jeff finished my job earlier than he promised. If you have
+            welding needs, Jeff should be your number one source for welding. Jeff also has a good inventory
+            of steel four you needs. My son had Jeff do work and he also thought Jeff to be the best ever.
+            Once you have Jeff do your work, you won&rsquo;t ever look at anyone else again.&rdquo;</blockquote>
+          <cite>Eric S.</cite>
+        </article>
+
+        <article class="glass rev-card rv">
+          <span class="stars" aria-hidden="true">
+            <svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg>
+          </span>
+          <blockquote>&ldquo;Jeff besides being an excellent welder he is a great guy. Reasonable prices and
+            very good work. Would recommend him to anyone.&rdquo;</blockquote>
+          <cite>Charles R.</cite>
+        </article>
+
+        <article class="glass rev-card rv">
+          <span class="stars" aria-hidden="true">
+            <svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg>
+          </span>
+          <blockquote>&ldquo;Very nice and fantastic at what he does ..other welders told me they could not
+            fix my part he did and still working fantastic today ...&rdquo;</blockquote>
+          <cite>Ray H.</cite>
+        </article>
+      </div>
+
+      <p class="agg rv"><b>5.0</b> average across <b>15</b> Google reviews.</p>
+    </div>
+  </section>
+
+  <!-- ================= REACH ================= -->
+  <section class="sec" id="reach">
+    <div class="wrap">
+      <p class="eyebrow rv"><span class="rule"><i></i><i></i><i></i></span> Getting hold of the shop</p>
+      <h2 class="rv" style="margin-bottom:32px"><span class="grad">Call first.</span></h2>
+
+      <div class="reach">
+        <div class="glass reach-card rv">
+          <h3>Call the shop</h3>
+          <a class="tel-big" href="tel:+19416259555">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#aab5c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <span class="grad">(941) 625-9555</span>
+          </a>
+          <p class="note">Lee Ironworks does not post hours on its Google listing, so a phone call is the
+            way to find out what is on the bench this week and when to bring something by.</p>
+          <p class="note">Describe the part, the metal if you know it, and what it has to hold. Reviewers
+            call Jeff an easy man to talk to about a job before anything gets committed.</p>
+          <div class="btns" style="margin-top:18px">
+            <a class="btn btn-a" href="tel:+19416259555" style="min-height:48px;font-size:.96rem">Call now</a>
+          </div>
+        </div>
+
+        <div class="glass reach-card rv">
+          <h3>The shop</h3>
+          <address class="addr">4149 Electric Way<br>Port Charlotte, FL 33980</address>
+          <a class="btn btn-b" href="https://maps.google.com/?q=4149+Electric+Way,+Port+Charlotte,+FL+33980" target="_blank" rel="noopener" style="min-height:48px;font-size:.96rem">Get directions</a>
+          <p class="note">A welding shop with an address on Electric Way. Some places name themselves.</p>
+          <p class="note">It is a working industrial street rather than a storefront, so call before you
+            load a part into the truck.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CLOSER ================= -->
+  <section class="sec-tight">
+    <div class="wrap">
+      <div class="glass closer rv">
+        <h2><span class="grad-e">Bring it by Electric Way.</span></h2>
+        <p class="lead">The bracket that has to hold, the part somebody else refused, the piece that has been
+          sitting in the garage since you meant to deal with it. One phone call.</p>
+        <div class="btns">
+          <a class="btn btn-a" href="tel:+19416259555">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (941) 625-9555
+          </a>
+          <a class="btn btn-b" href="https://maps.google.com/?q=4149+Electric+Way,+Port+Charlotte,+FL+33980" target="_blank" rel="noopener">Get directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="foot-b">
+        <svg class="mk" aria-hidden="true"><use href="#seam"></use></svg>
+        <b>Lee Ironworks</b>
+      </div>
+      <p style="margin-top:8px">4149 Electric Way, Port Charlotte, FL 33980 &middot;
+        <a href="tel:+19416259555">(941) 625-9555</a></p>
+    </div>
+    <p class="credit">Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness","HomeAndConstructionBusiness"],
+  "name": "Lee Ironworks",
+  "description": "Welding and metal fabrication in Port Charlotte, Florida — repair work other shops turned down, support brackets and structural welds, antique metal repair and one-off pieces.",
+  "url": "https://wilsoninnovations.net/lee-ironworks/",
+  "image": "https://wilsoninnovations.net/lee-ironworks/img/og-lee-ironworks.jpg",
+  "telephone": "+1-941-625-9555",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4149 Electric Way",
+    "addressLocality": "Port Charlotte",
+    "addressRegion": "FL",
+    "postalCode": "33980",
+    "addressCountry": "US"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Port Charlotte, Florida"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "15",
+    "bestRating": "5"
+  }
+}
+</script>
+
+<script>
+(function () {
+  var d = document.documentElement;
+  d.className += ' js';
+  var els = document.querySelectorAll('.rv');
+  if (!('IntersectionObserver' in window)) {
+    for (var i = 0; i < els.length; i++) els[i].classList.add('in');
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px 12% 0px', threshold: 0 });
+  for (var j = 0; j < els.length; j++) io.observe(els[j]);
+  // momentum-scroll safety sweep
+  setTimeout(function () {
+    for (var k = 0; k < els.length; k++) {
+      var r = els[k].getBoundingClientRect();
+      if (r.top < window.innerHeight) els[k].classList.add('in');
+    }
+  }, 900);
+})();
+</script>
+
+</body>
+</html>
